@@ -1,0 +1,36 @@
+.section {
+    font-family: Helvetica;
+    font-weight: bold;
+}
+
+#title {
+    color: Khaki;
+    font-size: 60px;
+    text-align: center;
+    background-image: url("img/image1.jpeg")
+}
+
+.heading {
+    color: white;
+}
+
+#heading1 {
+    background-color: mediumspringgreen;
+}
+
+#heading2 {
+    background-color: lightcoral;
+}
+
+#heading3 {
+    background-color: skyblue;
+}
+
+.description {
+    font-weight: normal;
+}
+
+.price{
+    font-weight: bold;
+    color: blue;
+}
