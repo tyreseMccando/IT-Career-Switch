@@ -5,13 +5,14 @@
 
 #title {
     color: Khaki;
-    font-size: 60px;
+    font-size: 100px;
     text-align: center;
     background-image: url("img/image1.jpeg")
 }
 
 .heading {
     color: white;
+    font-size: 32px;
 }
 
 #heading1 {
