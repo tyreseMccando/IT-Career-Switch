@@ -24,64 +24,58 @@ const batch = [valid1, valid2, valid3, valid4, valid5, invalid1, invalid2, inval
 
 
 // Add your functions below:
-// Checkpoint 3
-const validateCred =arr =>  {
+//Checkpoint 3
+function validateCred(arr) {
+  let sum = 0;
+  for (let i = arr.length - 1; i >= 0; i--) {
+    let current = arr[i];
 
-  let newArray = [];
-  let newArray2 = [];
-  
-  newArray.push(arr[arr.length -1]);
-  for (let i=(arr.length -2); i >=0 ; i-- ){
-    if (((i - arr.length) % 2) === 0)
-   { newArray.push((arr[i]) * 2);} else {newArray.push((arr[i]) );}
-  };
-  newArray.forEach(num => {
-    (num > 9) ? newArray2.push(num -9) : newArray2.push(num)
-  })
-  let sum = newArray2.reduce((x, y) => x + y);
-
-
-  return (sum % 10) === 0;
-};
+    if ((arr.length - 1 - i) % 2 ===1) {
+      current *= 2;
+      if (current > 9) current -=9;
+    }
+    sum += current;
+  }
+  return sum % 10 === 0;
+}
 
 //Checkpoint 4
- const findInvalidCards = arrays => {
-   let invalidCards = []
-   for (let array of arrays){
-     let check = validateCred(array);
-     if (!check) { invalidCards.push(array);}}
-     return invalidCards;
- }
+function findInvalidCards(batch) {
+  let invalidCards = []; // Should be declared inside the function (local)
+  
+  for (let i = 0; i < batch.length; i++) {
+    if (!validateCred(batch[i])) {
+      invalidCards.push(batch[i]);
+    }
+  }
 
+  return invalidCards;
+}
 
-//Checkpoint 5
- const idInvalidCardCompanies = invalidCards => {
-    let companies = [];
-   for (let card of invalidCards){
-     let company = '';
-     switch (card[0]){
-       case 3: company = 'Amex (American Express)';
-       break;
-       case 4: company = 'Visa';
-       break;
-       case 5: company = 'Mastercard';
-       break;
-       case 6: company = 'Discover';
-       break;
-       default : company = 'Company not found' 
-     };
-     if (!companies.includes(company)){companies.push(company);};
-   };
-   return companies;
- }
+//Checkpoint 5:
+function idInvalidCardCompanies(invalidCards) {
+  let results = [];
 
-invalidCards = findInvalidCards(batch);
-console.log(findInvalidCards(batch));
+  for (let i = 0; i < invalidCards.length; i++) {
+    let companyName = '';
+    
+    if (invalidCards[i][0] === 3) {
+      companyName = ('Amex (American Express)');
+    } else if (invalidCards[i][0] === 4) {
+      companyName = ('Visa');
+    } else if (invalidCards[i][0] === 5) {
+      companyName = ('Mastercard');
+    } else if (invalidCards[i][0] === 6) {
+      companyName = ('Discover');
+    } else {
+      companyName = 'Company not found';
+    }
+    if (!results.includes(companyName)) {
+      results.push(companyName);
+    }
+  } 
+  return results
+}
+
+const invalidCards = findInvalidCards(batch);
 console.log(idInvalidCardCompanies(invalidCards));
-
-
-
-
-
-
-
