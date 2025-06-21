@@ -13,80 +13,78 @@ const mockUpStrand = () => {
   return newStrand
 }
 
-const pAequorFactory = (num, bases) => {
+//Checkpoint 3 + 4:
+function pAequorFactory(specimenNum, dna) {
   return {
-    _specimenNum: num,
-    _dna: bases,
+    specimenNum: specimenNum,
+    dna: dna,
     mutate() {
-      randomBase = Math.floor(Math.random() * 15);
-      dnaBasesNoA = ['T', 'C', 'G'];
-      dnaBasesNoT = ['A', 'C', 'G'];
-      dnaBasesNoC = ['A', 'T', 'G'];
-      dnaBasesNoG = ['A', 'T', 'C'];
-      if (this._dna[randomBase] === 'A') {
-        this._dna[randomBase] = dnaBasesNoA[Math.floor(Math.random() * 3)];
-      } else if (this._dna[randomBase] === 'T') {
-        this._dna[randomBase] = dnaBasesNoT[Math.floor(Math.random() * 3)];
-      } else if (this.dna[randomBase] === 'C') {
-        this._dna[randomBase] = dnaBasesNoC[Math.floor(Math.random() * 3)];
-      } else {
-        this._dna[randomBase] = dnaBasesNoG[Math.floor(Math.random() * 3)];
-      }
-      return this._dna;
-    },
-    compareDNA(pAequor) {
-      numberCommonality = 0;
-      for (let i = 0; i < pAequor['dna'].length; i++) {
-        if (pAequor.dna[i] === this._dna[i]) {
-          numberCommonality++;
+  // 1. Pick a random index: use Math.random() * 15
+  const randIndex = Math.floor(Math.random() * 15);
+  // 2. Get current base at that index: this.dna[index]
+  const currentBase = this.dna[randIndex];
+  // 3. Create an array of other possible bases
+  const dnaBases = ['A', 'T', 'C', 'G'];
+  const possibleBases = dnaBases.filter(base => base !== currentBase)
+  // 4. Randomly choose a new base from that array
+  const newBase = possibleBases[Math.floor(Math.random() * possibleBases.length)]
+  // 5. Replace the base in this.dna at that index
+  this.dna[randIndex] = newBase;
+  // 6. Return this.dna
+  return this.dna;
+    }, //Checkpoint 5:
+    compareDNA(otherOrganism) {
+      let matchCount = 0;
+      for (let i = 0; i < 15; i++) {
+        if (this.dna[i] === otherOrganism.dna[i]) {
+          matchCount++;
+          }
+        }
+      let percentage = (matchCount / this.dna.length) * 100;
+      console.log(`specimen #${this.specimenNum} and specimen #${otherOrganism.specimenNum} have ${percentage}% DNA in common`);
+      }, // Checkpoint 6:
+      willLikelySurvive() {
+        let survivalCount = 0;
+        for (let dna of this.dna) {
+          if (dna === 'C' || dna == 'G') {
+          survivalCount++;
+          }
+        }
+        let percentage = (survivalCount / this.dna.length) * 100
+        if (percentage >= 60) {
+          return true;
+          } else {
+            return false;
+            }
+          } 
         }
       }
-      percentCommonality = ((numberCommonality / 15) * 100).toFixed(2);
-      console.log(`Specimen #${this._specimenNum} and Specimen #${pAequor._specimenNum} have ${percentCommonality}% DNA in common.`)
-    },
-    willLikelySurvive() {
-      cAndGCounter = 0;
-      for (let i = 0; i < this._dna.length; i++) {
-        if (this._dna[i] === 'C' || this._dna[i] === 'G') {
-          cAndGCounter++;
-        }
-      }
-      if (cAndGCounter < 9) {
-        return false;
-      } else {
-        return true;
-      }
-    }
-  };
-};
 
-// Creating 30 pAequor that are likely to survive
-const survivors = [];
-while (survivors.length < 30) {
-  pAequorNumber = survivors.length + 1;
-  newPAequor = pAequorFactory(pAequorNumber, mockUpStrand());
-  if (newPAequor.willLikelySurvive() === true) {
-    survivors.push(newPAequor);
+//Checkpoint 7:
+const study = [];
+let specimenNum = 1;
+
+while (study.length < 30) {
+  const newOrg = pAequorFactory(specimenNum, mockUpStrand());
+  if (newOrg.willLikelySurvive()) {
+    study.push(newOrg);
   }
+  specimenNum++;
 }
-console.log(survivors);
 
+console.log(`Total specimens generated to get 30 survivors: ${specimenNum - 1}`);
 
-// TESTS FOR FACTORY FUNCTION
-/*
-const test1 = pAequorFactory(1, mockUpStrand());
-const test2 = pAequorFactory(2, mockUpStrand());
-console.log(test1._dna);
-console.log(test2._dna);
-test1.compareDNA(test2);
-console.log(test1.willLikelySurvive());
-console.log(test2.willLikelySurvive());
-*/
-
-
-
-
-
-
+const testOrganism = pAequorFactory(1, mockUpStrand());
+console.log('Before:', testOrganism.dna);
+testOrganism.mutate();
+console.log('After: ', testOrganism.dna);
+const org1 = pAequorFactory(1, mockUpStrand());
+const org2 = pAequorFactory(2, mockUpStrand());
+org1.compareDNA(org2);
+const org = pAequorFactory(1, mockUpStrand());
+console.log(org.dna);
+console.log(org.willLikelySurvive()); 
+console.log('Surviving Specimens:');
+console.log(study);
 
 
