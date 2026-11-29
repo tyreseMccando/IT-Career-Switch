@@ -16,11 +16,13 @@ For recruiter-facing production projects, see:
 
 These are the strongest coursework projects to review first:
 
-- [`film-finder`](./film-finder/README.md): API-driven movie discovery app with dynamic filtering logic
-- [`workaround-explorer`](./workaround-explorer/README.md): data analysis and salary comparison logic in modular JavaScript
-- [`factorial-feature`](./factorial-feature/README.md): test-focused algorithm exercise
-- [`challenge-project-responsive-club-website`](./challenge-project-responsive-club-website/README.md): responsive front-end layout implementation
-- [`off-platform-project-tea-cozy`](./off-platform-project-tea-cozy/README.md): polished static landing page build
+- [`film-finder`](./film-finder/README.md): API-driven movie discovery — combines genre/cast filters into one flow
+- [`workaround-explorer`](./workaround-explorer/README.md): salary comparison insights from modular JavaScript data transforms
+- [`factorial-feature`](./factorial-feature/README.md): test-focused algorithm exercise with clean function design
+- [`challenge-project-responsive-club-website`](./challenge-project-responsive-club-website/README.md): responsive brand layout that stays coherent across devices
+- [`off-platform-project-tea-cozy`](./off-platform-project-tea-cozy/README.md): polished landing page built from a visual brand brief
+
+Each featured project README includes **business impact** and a short **what I'd improve next** section.
 
 ## Visual Previews
 
