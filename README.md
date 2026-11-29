@@ -26,11 +26,13 @@ For recruiter-facing production projects, see:
 
 Each top-level folder represents an individual exercise or challenge project, for example:
 
-- `Film Finder` - JavaScript app logic and API-driven interactions
-- `Challenge Project: Credit Card Checker` - array and algorithm practice
-- `WorkAround Explorer` - object and data manipulation patterns
-- `Video Player` - React component practice
-- `Factorial Feature` - JavaScript with test-oriented structure
+- `film-finder` - JavaScript app logic and API-driven interactions
+- `challenge-project-credit-card-checker` - array and algorithm practice
+- `workaround-explorer` - object and data manipulation patterns
+- `video-player` - React component practice
+- `factorial-feature` - JavaScript with test-oriented structure
+
+A full folder list is available in [`PROJECT_INDEX.md`](./PROJECT_INDEX.md).
 
 ## How To Review This Repository
 
@@ -42,7 +44,7 @@ If you are reviewing this as an employer:
 
 ## Notes
 
-- Folder names are preserved from the original coursework naming conventions.
+- Folder names have been normalized to kebab-case for easier navigation and cleaner presentation.
 - This repository is kept as an archive rather than a single deployable application.
 
 ## Author
