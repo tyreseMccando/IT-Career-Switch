@@ -12,6 +12,23 @@ For recruiter-facing production projects, see:
 - [Gazetteer](https://github.com/tyreseMccando/gazetteer)
 - [Company Directory](https://github.com/tyreseMccando/company-directory)
 
+## Best Work In This Repository
+
+These are the strongest coursework projects to review first:
+
+- [`film-finder`](./film-finder/README.md): API-driven movie discovery app with dynamic filtering logic
+- [`workaround-explorer`](./workaround-explorer/README.md): data analysis and salary comparison logic in modular JavaScript
+- [`factorial-feature`](./factorial-feature/README.md): test-focused algorithm exercise
+- [`challenge-project-responsive-club-website`](./challenge-project-responsive-club-website/README.md): responsive front-end layout implementation
+- [`off-platform-project-tea-cozy`](./off-platform-project-tea-cozy/README.md): polished static landing page build
+
+## Visual Previews
+
+![Responsive Club Website](./challenge-project-responsive-club-website/resources/img/photo1.jpg)
+![Tea Cozy](./off-platform-project-tea-cozy/resources/images/img-locations-background.webp)
+![Company Home Flexbox](./challenge-project-company-home-page-with-flexbox/resources/img/team1.jpg)
+![Dasmoto Project](./off-platform-project-dasmotos-arts-and-crafts/spec.jpg)
+
 ## Skills Demonstrated
 
 - Semantic HTML and responsive CSS layouts
