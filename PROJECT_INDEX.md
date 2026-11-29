@@ -4,7 +4,7 @@ Normalized top-level project folders in this repository.
 
 - `animal-fun-facts` - Animal Fun Facts
 - `authorization-form` - Authorization Form
-- `broadway` - Broadway
+- `broadway` - Broadway marketing landing page (HTML/CSS)
 - `build-a-library` - Build A Library
 - `challenge-project-build-a-website-design-system` - Challenge Project Build A Website Design System
 - `challenge-project-build-your-own-cheat-sheet` - Challenge Project Build Your Own Cheat Sheet
@@ -34,7 +34,7 @@ Normalized top-level project folders in this repository.
 - `paint-store` - Paint Store
 - `passing-thoughts` - Passing Thoughts
 - `piano-keys` - Piano Keys
-- `pupspa` - Pupspa
+- `pupspa` - PupSpa CSS Grid local-business page
 - `race-day` - Race Day
 - `rock-paper-or-scissors` - Rock Paper Or Scissors
 - `rooster-regulation` - Rooster Regulation
@@ -48,7 +48,7 @@ Normalized top-level project folders in this repository.
 - `the-summit` - The Summit
 - `training-days` - Training Days
 - `tsunami-coffee` - Tsunami Coffee
-- `typography` - Typography
+- `typography` - Editorial typography / travel journal page
 - `video-player` - Video Player
 - `whale-talk` - Whale Talk
 - `wine-festival-schedule` - Wine Festival Schedule

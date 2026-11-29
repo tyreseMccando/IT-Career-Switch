@@ -24,6 +24,14 @@ These are the strongest coursework projects to review first:
 
 Each featured project README includes **business impact** and a short **what I'd improve next** section.
 
+## CSS Fundamentals Also Worth Opening
+
+These smaller layout/typography exercises now have the same README treatment:
+
+- [`broadway`](./broadway/README.md): studio marketing landing page
+- [`pupspa`](./pupspa/README.md): CSS Grid local-business page (PupSpa)
+- [`typography`](./typography/README.md): editorial type hierarchy and long-form layout
+
 ## Visual Previews
 
 ![Responsive Club Website](./challenge-project-responsive-club-website/resources/img/photo1.jpg)
