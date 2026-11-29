@@ -1,5 +1,8 @@
 # Project Index
 
+Each folder includes a local `README.md` with impact, skills, run steps, and next improvements.
+
+
 Normalized top-level project folders in this repository.
 
 - `animal-fun-facts` - Animal Fun Facts

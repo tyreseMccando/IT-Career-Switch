@@ -61,6 +61,17 @@ Each top-level folder represents an individual exercise or challenge project, fo
 
 A full folder list is available in [`PROJECT_INDEX.md`](./PROJECT_INDEX.md).
 
+## Project READMEs
+
+Every project folder now includes a short README with:
+
+- business impact
+- skills demonstrated
+- run instructions
+- what I'd improve next
+
+Start with **Best Work**, then browse any other folder as supporting evidence of progression.
+
 ## How To Review This Repository
 
 If you are reviewing this as an employer:
